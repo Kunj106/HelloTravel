@@ -1,0 +1,78 @@
+reg_id,action,reason
+KTS-1002,NOT_HOUSED,Accommodation not required
+KTS-1004,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1008,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1014,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1018,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1022,EXCLUDED_TEST,Test registration excluded from room allocation
+KTS-1023,EXCLUDED_TEST,Test registration excluded from room allocation
+KTS-1032,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1034,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1035,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1037,NOT_HOUSED,Registration cancelled
+KTS-1040,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1051,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1054,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1056,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1058,NOT_HOUSED,Stay outside hotel contract window
+KTS-1063,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1066,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1069,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1072,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1074,NOT_HOUSED,Stay outside hotel contract window
+KTS-1080,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1087,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1104,NOT_HOUSED,Stay outside hotel contract window
+KTS-1110,NOT_HOUSED,Accommodation not required
+KTS-1111,EXCLUDED_TEST,Test registration excluded from room allocation
+KTS-1112,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1114,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1122,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1124,NOT_HOUSED,Stay outside hotel contract window
+KTS-1126,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1127,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1138,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1142,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1143,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1146,NOT_HOUSED,Registration cancelled
+KTS-1159,NOT_HOUSED,Stay outside hotel contract window
+KTS-1169,NOT_HOUSED,Accommodation not required
+KTS-1171,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1173,NOT_HOUSED,Registration cancelled
+KTS-1174,NOT_HOUSED,Invalid stay duration
+KTS-1188,NOT_HOUSED,Registration cancelled
+KTS-1195,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1196,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1197,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1204,NOT_HOUSED,Invalid stay duration
+KTS-1205,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1211,NOT_HOUSED,Accommodation not required
+KTS-1215,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1216,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1217,NOT_HOUSED,Accommodation not required
+KTS-1218,NOT_HOUSED,Registration cancelled
+KTS-1219,EXCLUDED_TEST,Test registration excluded from room allocation
+KTS-1220,NOT_HOUSED,Registration cancelled
+KTS-1229,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1232,NOT_HOUSED,Registration cancelled
+KTS-1244,NOT_HOUSED,Registration cancelled
+KTS-1249,NOT_HOUSED,Accommodation not required
+KTS-1255,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1261,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1264,NOT_HOUSED,Invalid stay duration
+KTS-1271,NOT_HOUSED,Accommodation not required
+KTS-1274,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1275,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1277,NOT_HOUSED,Accommodation not required
+KTS-1279,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1283,NOT_HOUSED,Accommodation not required
+KTS-1285,EXCLUDED_TEST,Test registration excluded from room allocation
+KTS-1288,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1292,NOT_HOUSED,Registration cancelled
+KTS-1296,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1299,SUPERSEDED,Older submission replaced by a later submission with the same email
+KTS-1302,NOT_HOUSED,Accommodation not required
+KTS-1304,NOT_HOUSED,Registration cancelled
+KTS-1309,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date
+KTS-1314,NOT_HOUSED,Accommodation not required
+KTS-1334,NOT_HOUSED,Accommodation not required; Invalid or missing check-in/check-out date

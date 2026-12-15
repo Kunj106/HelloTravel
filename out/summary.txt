@@ -1,0 +1,28 @@
+KONKAN TECH SUMMIT 2027 - ROOM ALLOCATION SUMMARY
+=======================================================
+
+TOTAL ALLOCATED GUESTS: 264
+TOTAL EXCEPTIONS: 77
+
+ROOMS USED PER HOTEL PER NIGHT
+----------------------------------------
+2027-02-03 | CB | 36 rooms used
+2027-02-04 | CB | 80 rooms used
+2027-02-05 | CB | 80 rooms used
+2027-02-06 | CB | 71 rooms used
+2027-02-04 | OVERFLOW | 1 rooms used
+2027-02-05 | OVERFLOW | 1 rooms used
+2027-02-06 | OVERFLOW | 1 rooms used
+2027-02-04 | PG | 70 rooms used
+2027-02-05 | PG | 70 rooms used
+2027-02-06 | PG | 56 rooms used
+2027-02-04 | SS | 54 rooms used
+2027-02-05 | SS | 42 rooms used
+2027-02-06 | SS | 32 rooms used
+
+OVERFLOW COST SUMMARY
+----------------------------------------
+Overflow hotel: City Stay Margao
+Rate per room-night: Rs. 9,500
+Total overflow room-nights: 3
+Total overflow cost: Rs. 28,500
