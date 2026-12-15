@@ -406,7 +406,7 @@ You can either download the project from GitHub or clone it using Git.
 
 To clone the repository:
 
-git clone https://github.com/YOUR-USERNAME/RoomBlockAssignment.git
+git clone https://github.com/Kunj106/HelloTravel.git
 
 Navigate into the project directory:
 
