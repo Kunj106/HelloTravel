@@ -410,7 +410,7 @@ git clone https://github.com/Kunj106/HelloTravel.git
 
 Navigate into the project directory:
 
-cd helloTravel
+cd RoomBlockAssignment
 
 Make sure the required files are present:
 
